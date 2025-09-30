@@ -1,0 +1,561 @@
+[gd_scene load_steps=79 format=3 uid="uid://b7l6cdc3m2fyj"]
+
+[ext_resource type="PackedScene" uid="uid://c75ghp6e5cn5j" path="res://Cairo Airport EOH Extra/Airport/Airport.fbx" id="1_aw5pg"]
+[ext_resource type="Texture2D" uid="uid://cp732baj8gwlh" path="res://Cairo Airport EOH Extra/Airport/ntxr000.png" id="2_6e246"]
+[ext_resource type="Texture2D" uid="uid://jcwf8sk7w0oa" path="res://Cairo Airport EOH Extra/Airport/ntxr001.png" id="3_tujlw"]
+[ext_resource type="Texture2D" uid="uid://cauhxv060ykbk" path="res://Cairo Airport EOH Extra/Airport/ntxr002.png" id="4_c84jr"]
+[ext_resource type="Texture2D" uid="uid://dp2priaxoqbts" path="res://Cairo Airport EOH Extra/Airport/ntxr003.png" id="5_a4dj4"]
+[ext_resource type="Texture2D" uid="uid://clfo4iu5x5mvf" path="res://Cairo Airport EOH Extra/Airport/ntxr005.png" id="6_yo0xp"]
+[ext_resource type="Texture2D" uid="uid://c3e0gyim5ercm" path="res://Cairo Airport EOH Extra/Airport/ntxr006.png" id="7_udjis"]
+[ext_resource type="Texture2D" uid="uid://bsu2wx5umqk6c" path="res://Cairo Airport EOH Extra/Airport/ntxr007.png" id="8_qfdqj"]
+[ext_resource type="Texture2D" uid="uid://2xxwjsedglpe" path="res://Cairo Airport EOH Extra/Airport/ntxr008.png" id="9_8n47x"]
+[ext_resource type="Texture2D" uid="uid://bohuhijgosh72" path="res://Cairo Airport EOH Extra/Airport/ntxr009.png" id="10_x83c6"]
+[ext_resource type="Texture2D" uid="uid://dkql0e6yeojvd" path="res://Cairo Airport EOH Extra/Airport/ntxr010.png" id="11_2htq1"]
+[ext_resource type="Texture2D" uid="uid://cdxmnncy6eq8h" path="res://Cairo Airport EOH Extra/Airport/ntxr011.png" id="12_mjed8"]
+[ext_resource type="Texture2D" uid="uid://dc4ddxughnmgb" path="res://Cairo Airport EOH Extra/Airport/ntxr012.png" id="13_5cfh0"]
+[ext_resource type="Texture2D" uid="uid://dwliyk64whb1g" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr013.png" id="14_5twmi"]
+[ext_resource type="Texture2D" uid="uid://c0kcat1v5qu6i" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr014.png" id="15_2rgwq"]
+[ext_resource type="Texture2D" uid="uid://bd8q4jf41p5ks" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr015.png" id="16_alway"]
+[ext_resource type="Texture2D" uid="uid://c6ljdr51w0pmd" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr016.png" id="17_ar64s"]
+[ext_resource type="Texture2D" uid="uid://bnb8jp66irapw" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr017.png" id="18_e02yb"]
+[ext_resource type="Texture2D" uid="uid://dtw213kcfaswy" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr018.png" id="19_tu3im"]
+[ext_resource type="Texture2D" uid="uid://g785gtck0fg6" path="res://Cairo Airport EOH Extra/Airport/ntxr019.png" id="20_um1fc"]
+[ext_resource type="Texture2D" uid="uid://bywfpcfndbb76" path="res://Cairo Airport EOH Extra/Airport/ntxr020.png" id="21_75yqh"]
+[ext_resource type="Texture2D" uid="uid://dtokhsyxbfown" path="res://Cairo Airport EOH Extra/Airport/ntxr021.png" id="22_ao0by"]
+[ext_resource type="Texture2D" uid="uid://c77db7xjkgne8" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr022.png" id="23_wafhm"]
+[ext_resource type="Texture2D" uid="uid://bb2hdrkmkgyhd" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr023.png" id="24_p7h87"]
+[ext_resource type="Texture2D" uid="uid://bqllkdn55tg6j" path="res://Cairo Airport EOH Extra/Extra Textures/ntxr024.png" id="25_ovv82"]
+[ext_resource type="Texture2D" uid="uid://diogbn8gvpoh7" path="res://Smoke/T_smoke_b7.png" id="26_tujlw"]
+[ext_resource type="Texture2D" uid="uid://ktfwvjqcp5mk" path="res://Smoke/T_smoke_flipbook.png" id="27_c84jr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uafp3"]
+albedo_texture = ExtResource("2_6e246")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ni6pg"]
+albedo_texture = ExtResource("3_tujlw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tenm0"]
+albedo_texture = ExtResource("4_c84jr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6v8c8"]
+albedo_texture = ExtResource("4_c84jr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hge13"]
+albedo_texture = ExtResource("5_a4dj4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qwrag"]
+albedo_texture = ExtResource("6_yo0xp")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vn50n"]
+albedo_texture = ExtResource("7_udjis")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ru10"]
+albedo_texture = ExtResource("8_qfdqj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xrtay"]
+albedo_texture = ExtResource("9_8n47x")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n4xsd"]
+albedo_texture = ExtResource("10_x83c6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dkths"]
+albedo_texture = ExtResource("11_2htq1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_21dwr"]
+albedo_texture = ExtResource("12_mjed8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mjmw"]
+albedo_texture = ExtResource("13_5cfh0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v411w"]
+albedo_texture = ExtResource("14_5twmi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48ngf"]
+albedo_texture = ExtResource("15_2rgwq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xfers"]
+albedo_texture = ExtResource("16_alway")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nluxi"]
+albedo_texture = ExtResource("17_ar64s")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ddw8"]
+albedo_texture = ExtResource("18_e02yb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mpad"]
+albedo_texture = ExtResource("19_tu3im")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pe6x0"]
+albedo_texture = ExtResource("20_um1fc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rj61u"]
+albedo_texture = ExtResource("21_75yqh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_byyod"]
+albedo_texture = ExtResource("22_ao0by")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xvj67"]
+albedo_texture = ExtResource("23_wafhm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjn6u"]
+albedo_texture = ExtResource("24_p7h87")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cibxe"]
+albedo_texture = ExtResource("25_ovv82")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aw5pg"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.27423275, 0.16407117, 0.099216424, 1)
+albedo_texture = ExtResource("22_ao0by")
+albedo_texture_force_srgb = true
+albedo_texture_msdf = true
+rim_enabled = true
+proximity_fade_enabled = true
+
+[sub_resource type="Curve" id="Curve_6e246"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.56373936, 0.5946548), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_tujlw"]
+curve = SubResource("Curve_6e246")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_c84jr"]
+particle_flag_align_y = true
+particle_flag_damping_as_friction = true
+emission_shape = 3
+emission_box_extents = Vector3(20, 1, 40)
+angle_min = -179.99998
+angle_max = 478.30002
+spread = 153.377
+tangential_accel_min = 0.5099977
+tangential_accel_max = 0.5099977
+damping_max = 10.742001
+scale_min = 0.14
+scale_max = 2.3
+scale_curve = SubResource("CurveTexture_tujlw")
+turbulence_noise_strength = 20.0
+turbulence_noise_scale = 0.523
+collision_mode = 1
+collision_friction = 0.0
+collision_bounce = 1.0
+
+[sub_resource type="PrismMesh" id="PrismMesh_a4dj4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yo0xp"]
+transparency = 1
+albedo_color = Color(0.44291803, 0.28901997, 0.17786491, 1)
+albedo_texture = ExtResource("22_ao0by")
+albedo_texture_force_srgb = true
+albedo_texture_msdf = true
+proximity_fade_enabled = true
+
+[sub_resource type="Curve" id="Curve_udjis"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.56373936, 0.5946548), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_qfdqj"]
+curve = SubResource("Curve_udjis")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_8n47x"]
+particle_flag_align_y = true
+particle_flag_damping_as_friction = true
+emission_shape = 3
+emission_box_extents = Vector3(20, 1, 40)
+angle_min = -179.99998
+angle_max = 478.30002
+spread = 153.377
+tangential_accel_min = 0.5099977
+tangential_accel_max = 0.5099977
+damping_max = 10.742001
+scale_min = 0.14
+scale_max = 1.3
+scale_curve = SubResource("CurveTexture_qfdqj")
+turbulence_noise_strength = 20.0
+turbulence_noise_scale = 0.523
+collision_mode = 1
+collision_friction = 0.0
+collision_bounce = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a4dj4"]
+transparency = 1
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_texture = ExtResource("26_tujlw")
+billboard_mode = 3
+particles_anim_h_frames = 1
+particles_anim_v_frames = 1
+particles_anim_loop = false
+proximity_fade_enabled = true
+
+[sub_resource type="Curve" id="Curve_yo0xp"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.49858356, 1), 0.0, 0.0, 0, 0, Vector2(0.835694, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_a6gra"]
+curve = SubResource("Curve_yo0xp")
+
+[sub_resource type="Gradient" id="Gradient_udjis"]
+offsets = PackedFloat32Array(0, 0.16819572, 0.617737, 0.88073397)
+colors = PackedColorArray(0.9685872, 5.679429e-06, 7.70092e-07, 1, 0.57519144, 0.11593782, 0.00967688, 1, 0.47207344, 0.45900345, 0.08067048, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_15c7i"]
+gradient = SubResource("Gradient_udjis")
+use_hdr = true
+
+[sub_resource type="Curve" id="Curve_qfdqj"]
+_limits = [0.0, 2.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.60056657, 0.45100236), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_dpmuy"]
+curve = SubResource("Curve_qfdqj")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_x83c6"]
+particle_flag_rotate_y = true
+emission_shape = 1
+emission_sphere_radius = 0.01
+angle_min = -179.99998
+angle_max = 180.00002
+direction = Vector3(0, 1, 0)
+spread = 8.0
+initial_velocity_min = 1.8
+initial_velocity_max = 2.3
+angular_velocity_min = -50.000015
+angular_velocity_max = 49.99998
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -2.2351742e-06
+linear_accel_max = -2.2351742e-06
+scale_min = 0.9
+scale_max = 1.3
+scale_curve = SubResource("CurveTexture_dpmuy")
+color_ramp = SubResource("GradientTexture1D_15c7i")
+alpha_curve = SubResource("CurveTexture_a6gra")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = 0.059999976
+
+[sub_resource type="QuadMesh" id="QuadMesh_2htq1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mjed8"]
+transparency = 1
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_texture = ExtResource("27_c84jr")
+emission_enabled = true
+emission = Color(0.7373294, 0.735357, 1, 1)
+emission_energy_multiplier = 0.11
+billboard_mode = 3
+particles_anim_h_frames = 8
+particles_anim_v_frames = 8
+particles_anim_loop = false
+proximity_fade_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_5cfh0"]
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.23853211, 0.62079513, 0.8440367)
+colors = PackedColorArray(1, 1, 1, 1, 0, 1.0918403, 1.3455495, 0.448, 0.63318354, 0.08732563, 1.8247958, 1, 0.16118136, 0.14870575, 0.5946195, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ppyta"]
+gradient = SubResource("Gradient_5cfh0")
+use_hdr = true
+
+[sub_resource type="Curve" id="Curve_5twmi"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ykrsh"]
+curve = SubResource("Curve_5twmi")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_2rgwq"]
+particle_flag_rotate_y = true
+emission_shape = 1
+emission_sphere_radius = 0.7
+angle_min = -179.99998
+angle_max = 180.00002
+direction = Vector3(0, 1, 0)
+spread = 5.0
+initial_velocity_min = 1.8
+initial_velocity_max = 2.3
+angular_velocity_min = -50.000015
+angular_velocity_max = 49.99998
+gravity = Vector3(0, 0, 0)
+scale_min = 1.5
+scale_max = 3.0
+scale_curve = SubResource("CurveTexture_ykrsh")
+color = Color(1.353256, 1.1587777, 1.1587777, 1)
+color_ramp = SubResource("GradientTexture1D_ppyta")
+hue_variation_min = -2.2351742e-08
+hue_variation_max = 0.09999997
+anim_speed_min = 1.0
+anim_speed_max = 1.0
+
+[sub_resource type="QuadMesh" id="QuadMesh_alway"]
+
+[sub_resource type="Environment" id="Environment_ar64s"]
+fog_enabled = true
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0644
+
+[node name="Airport" instance=ExtResource("1_aw5pg")]
+
+[node name="Airport_mesh" parent="Airport/Airport_arm/Skeleton3D" index="0"]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, 0, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_uafp3")
+surface_material_override/1 = SubResource("StandardMaterial3D_ni6pg")
+surface_material_override/2 = SubResource("StandardMaterial3D_tenm0")
+surface_material_override/3 = SubResource("StandardMaterial3D_6v8c8")
+surface_material_override/4 = SubResource("StandardMaterial3D_hge13")
+surface_material_override/5 = SubResource("StandardMaterial3D_qwrag")
+surface_material_override/6 = SubResource("StandardMaterial3D_vn50n")
+surface_material_override/7 = SubResource("StandardMaterial3D_2ru10")
+surface_material_override/8 = SubResource("StandardMaterial3D_xrtay")
+surface_material_override/9 = SubResource("StandardMaterial3D_n4xsd")
+surface_material_override/10 = SubResource("StandardMaterial3D_dkths")
+surface_material_override/11 = SubResource("StandardMaterial3D_21dwr")
+surface_material_override/12 = SubResource("StandardMaterial3D_6mjmw")
+surface_material_override/13 = SubResource("StandardMaterial3D_v411w")
+surface_material_override/14 = SubResource("StandardMaterial3D_48ngf")
+surface_material_override/15 = SubResource("StandardMaterial3D_xfers")
+surface_material_override/16 = SubResource("StandardMaterial3D_nluxi")
+surface_material_override/17 = SubResource("StandardMaterial3D_4ddw8")
+surface_material_override/18 = SubResource("StandardMaterial3D_6mpad")
+surface_material_override/19 = SubResource("StandardMaterial3D_pe6x0")
+surface_material_override/20 = SubResource("StandardMaterial3D_rj61u")
+surface_material_override/21 = SubResource("StandardMaterial3D_byyod")
+surface_material_override/22 = SubResource("StandardMaterial3D_xvj67")
+surface_material_override/23 = SubResource("StandardMaterial3D_gjn6u")
+surface_material_override/24 = SubResource("StandardMaterial3D_cibxe")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13011217, 9.840433, 1.6456747)
+material_override = SubResource("StandardMaterial3D_aw5pg")
+amount = 80
+lifetime = 3.84
+speed_scale = 1.31
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_c84jr")
+draw_pass_1 = SubResource("PrismMesh_a4dj4")
+
+[node name="GPUParticlesCollisionBox3D" type="GPUParticlesCollisionBox3D" parent="." index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.28331, -1.1117928, 23.010956)
+size = Vector3(82.69995, 2.1850586, 100.163055)
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="." index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26022434, 1.26157, 3.2913494)
+material_override = SubResource("StandardMaterial3D_yo0xp")
+amount = 9
+lifetime = 1.56
+speed_scale = 0.69
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_8n47x")
+draw_pass_1 = SubResource("PrismMesh_a4dj4")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="." index="4"]
+transform = Transform3D(0.9747729, 0, 0.22319907, 0, 1, 0, -0.22319907, 0, 0.9747729, 6.1154337, 0.06787491, 3.0110655)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_4" type="GPUParticles3D" parent="VFX_Smoke_3" index="1"]
+transform = Transform3D(0.9747735, 0, 0.22319907, 0, 1, 0, -0.22319907, 0, 0.9747735, -9.333202, 0.06787491, -11.551859)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_4" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4" index="1"]
+transform = Transform3D(0.9747728, 0, 0.22319904, 0, 1, 0, -0.22319904, 0, 0.9747728, 2.6246963, 0.06787491, -11.028843)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_4" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_4" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_4" index="1"]
+transform = Transform3D(-0.49059823, -0.73373437, -0.4700502, 0.7774273, -0.1249003, -0.61644655, 0.3935987, -0.66785747, 0.631701, 3.5116997, 0.06787491, 18.128962)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_4" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_5" type="GPUParticles3D" parent="VFX_Smoke_3" index="2"]
+transform = Transform3D(-0.566073, -0.5661595, -0.59918755, 0.7774273, -0.1249003, -0.61644655, 0.27416834, -0.8147787, 0.51085037, -3.1838078, 0.25882483, 14.78014)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_4" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5" index="1"]
+transform = Transform3D(-0.858026, -0.35932106, -0.366986, 0.43968323, -0.14457574, -0.88644004, 0.26545992, -0.92194664, 0.2820369, 2.3614564, 15.963409, 0.25670624)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_4" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4" index="1"]
+transform = Transform3D(-0.3669172, 0.9277606, -0.06805712, -0.7445192, -0.33673418, -0.5764552, -0.5577295, -0.1608407, 0.81428945, -8.503445, 11.5027485, 6.1606755)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4/VFX_Smoke_4" index="0"]
+transform = Transform3D(0.9747732, 0, 0.22319908, 0, 1, 0, -0.22319908, 0, 0.9747732, 0.19235516, -0.053124905, 0.7062354)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_3" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_3" index="0"]
+transform = Transform3D(-0.98028183, 0, -0.19760603, 0, 1, 0, 0.19760603, 0, -0.98028183, -0.5724163, -0.053124905, -0.7373953)
+material_override = SubResource("StandardMaterial3D_a4dj4")
+amount = 30
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_x83c6")
+draw_pass_1 = SubResource("QuadMesh_2htq1")
+
+[node name="VFX_Smoke_1" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4/VFX_Smoke_4" index="1"]
+transform = Transform3D(-0.7696149, 0.15439576, 0.61956036, -0.5098475, -0.7327324, -0.4507321, 0.38438064, -0.6627716, 0.64264023, 8.046801, 12.953215, -3.2079842)
+material_override = SubResource("StandardMaterial3D_mjed8")
+amount = 60
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_2rgwq")
+draw_pass_1 = SubResource("QuadMesh_alway")
+
+[node name="VFX_Smoke_1" type="GPUParticles3D" parent="VFX_Smoke_3/VFX_Smoke_5/VFX_Smoke_4/VFX_Smoke_4/VFX_Smoke_1" index="0"]
+transform = Transform3D(-0.76961464, 0.15439574, 0.6195606, -0.5098476, -0.7327327, -0.45073217, 0.38438064, -0.6627717, 0.64264023, 10.786764, 3.8726006, -10.493317)
+material_override = SubResource("StandardMaterial3D_mjed8")
+amount = 60
+lifetime = 2.0
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_2rgwq")
+draw_pass_1 = SubResource("QuadMesh_alway")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." index="5"]
+environment = SubResource("Environment_ar64s")

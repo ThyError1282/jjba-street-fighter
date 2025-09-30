@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3 uid="uid://bj52s2qbjg4k6"]
+
+[ext_resource type="Script" uid="uid://bjpfls3pmx5b1" path="res://health_bar.gd" id="1_ypcvb"]
+[ext_resource type="Script" uid="uid://b1h50yvaa7ndy" path="res://label.gd" id="2_n0c2p"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ypcvb")
+
+[node name="PlayerHealth" type="TextureProgressBar" parent="Control"]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 30.0
+
+[node name="EnemyHealth" type="TextureProgressBar" parent="Control"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 280.0
+offset_bottom = 30.0
+grow_horizontal = 2
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("2_n0c2p")
